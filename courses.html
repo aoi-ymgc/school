@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightFutureAcademy - コース紹介</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="images/logo.webp" alt="BRIGHT FUTURE">
+            </a>
+        </div>
+        <nav class="global-nav" id="global-nav">
+            <ul>
+                <li><a href="courses.html">コース紹介</a></li>
+                <li><a href="instructors.html">講師紹介</a></li>
+                <li><a href="contact.html" class="btn-reserve">説明会を予約する</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <section id="courses" class="section-wrapper" style="padding-top:0;">
+        <div class="page-banner course-banner" style="background-image: url('images/course.webp');">
+            <h2>コース紹介</h2>
+        </div>
+        
+        <div class="container">
+            <h3 class="catchphrase text-white">「あなたに合った<span class="text-orange">学び</span>を見つけよう！」</h3>
+            
+            <div class="pill-group">
+                <a href="#course-basic" class="pill">基礎コース</a>
+                <a href="#course-career" class="pill">転換コース</a>
+                <a href="#course-practical" class="pill">実務コース</a>
+            </div>
+
+            <div class="course-card" id="course-basic">
+                <div class="card-header-navy">ベーシック・プログラミング基礎コース</div>
+                <div class="card-body">
+                    <h4 class="card-catchphrase text-blue-dark">「はじめの一歩が、<span class="text-orange">未来</span>を変える。」</h4>
+                    <p class="card-desc">プログラミングの基本概念、HTML/CSS、JavaScript基礎など<br>「基礎力の習得と学習習慣の構築」を目的とした導入コース</p>
+                    <div class="stats-table">
+                        <div class="stat-item">
+                            <div class="stat-head">受講期間</div>
+                            <div class="stat-val">3ヶ月</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-head">料金</div>
+                            <div class="stat-val">120,000円</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card" id="course-career">
+                <div class="card-header-navy">キャリア転換・ITスキル習得コース</div>
+                <div class="card-body">
+                    <h4 class="card-catchphrase text-blue-dark">「変わりたい、その意思が<span class="text-orange">武器</span>になる。」</h4>
+                    <p class="card-desc">フロント〜バックエンド開発、チーム開発の基礎など<br>「未経験から現場に通用する即戦力へ」を目指す中間コース</p>
+                    <div class="stats-table">
+                        <div class="stat-item">
+                            <div class="stat-head">受講期間</div>
+                            <div class="stat-val">6ヶ月</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-head">料金</div>
+                            <div class="stat-val">280,000円</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card" id="course-practical">
+                <div class="card-header-navy">実践型フルスタックエンジニア育成コース</div>
+                <div class="card-body">
+                    <h4 class="card-catchphrase text-blue-dark">「<span class="text-orange">技術</span>を、キャリアの核にする。」</h4>
+                    <p class="card-desc">Webアプリ開発、API設計、データベース運用、GitHub活用<br>「技術×実務経験×就職支援」まで含むフルセットコース</p>
+                    <div class="stats-table">
+                        <div class="stat-item">
+                            <div class="stat-head">受講期間</div>
+                            <div class="stat-val">6ヶ月</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-head">料金</div>
+                            <div class="stat-val">420,000円</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 40px; margin-bottom: 60px;">
+                <a href="contact.html" class="btn-primary" style="padding: 15px 40px; border-radius: 8px;">説明会を予約する <span class="check-icon">✓</span></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">
+            <a href="index.html">
+                <img src="images/logo.webp" alt="BRIGHT FUTURE">
+            </a>
+        </div>
+        <ul class="footer-links" style="margin: 0; padding: 0;">
+            <li><a href="instructors.html">講師紹介</a></li>
+            <li><a href="courses.html">コース紹介</a></li>
+            <li><a href="index.html">スクールの特徴</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

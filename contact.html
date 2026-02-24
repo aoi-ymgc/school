@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightFutureAcademy - 申し込み</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="images/logo.webp" alt="BRIGHT FUTURE">
+            </a>
+        </div>
+        <nav class="global-nav" id="global-nav">
+            <ul>
+                <li><a href="courses.html">コース紹介</a></li>
+                <li><a href="instructors.html">講師紹介</a></li>
+                <li><a href="contact.html" class="btn-reserve">説明会を予約する</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <section id="apply" class="application-section" style="padding-top: 80px; min-height: calc(100vh - 150px);">
+        <h2 class="section-title text-white">申し込みフォーム</h2>
+        
+        <form class="application-form" action="#" method="POST">
+            <div class="form-group">
+                <label for="name">お名前：</label>
+                <input type="text" id="name" name="name" placeholder="お名前を入力してください" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">メールアドレス：</label>
+                <input type="email" id="email" name="email" placeholder="メールアドレスを入力してください" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="tel">TEL：</label>
+                <input type="tel" id="tel" name="tel" placeholder="電話番号を入力してください" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="date">説明会予約日：</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            
+            <div class="form-submit">
+                <button type="submit" class="btn-primary" style="padding: 15px 40px; border-radius: 8px;">説明会を予約する <span class="check-icon">✓</span></button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-logo">
+            <a href="index.html">
+                <img src="images/logo.webp" alt="BRIGHT FUTURE">
+            </a>
+        </div>
+        <ul class="footer-links" style="margin: 0; padding: 0;">
+            <li><a href="instructors.html">講師紹介</a></li>
+            <li><a href="courses.html">コース紹介</a></li>
+            <li><a href="index.html">スクールの特徴</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightFutureAcademy - 講師紹介</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="images/logo.webp" alt="BRIGHT FUTURE">
+            </a>
+        </div>
+        <nav class="global-nav" id="global-nav">
+            <ul>
+                <li><a href="courses.html">コース紹介</a></li>
+                <li><a href="instructors.html">講師紹介</a></li>
+                <li><a href="contact.html" class="btn-reserve">説明会を予約する</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <section id="instructors" class="section-wrapper" style="padding-top:0;">
+        <div class="page-banner instructor-banner" style="background-image: url('images/instructor.webp');">
+            <h2>講師紹介</h2>
+        </div>
+
+        <div class="container">
+            <h3 class="catchphrase text-white">「頼れる講師陣があなたを<span class="text-orange">サポート</span>！」</h3>
+            
+            <div class="pill-group">
+                <a href="#inst-basic" class="pill">基礎コース講師</a>
+                <a href="#inst-career" class="pill">転換コース講師</a>
+                <a href="#inst-practical" class="pill">実務コース講師</a>
+            </div>
+
+            <div class="instructor-category" id="inst-basic">
+                <div class="card-header-navy">基礎コース講師</div>
+                <div class="card-body">
+                    <div class="instructor-profile">
+                        <div class="profile-image-wrap">
+                            <img src="images/inst1-1.webp" alt="inst1-1" class="rounded-img">
+                            <p class="inst-role" style="font-weight: bold; margin-bottom: 0;">基礎コース代表講師</p>
+                            <p class="inst-name" style="font-size: 1.2rem;">木曽 未来</p>
+                        </div>
+                        <div class="profile-details">
+                            <h4 class="card-catchphrase text-blue-dark" style="text-align: left;">「はじめての<span class="text-orange">一歩</span>を、安心と楽しさで導く。」</h4>
+                            <dl>
+                                <dt>経歴：</dt>
+                                <dd>元大手IT企業の社内教育担当。<br>プログラミング未経験者向け教材の開発を多数経験。</dd>
+                                <dt>担当：</dt>
+                                <dd>プログラミングの基礎概念、HTML/CSS、JavaScript入門</dd>
+                                <dt>実績：</dt>
+                                <dd>過去に500名以上の初心者にプログラミング指導を実施。<br>教育研修の満足度は常に90%以上。</dd>
+                            </dl>
+                            <div class="text-center">
+                                <p class="quote">「初めてのコードは、きっと未来の扉を開く鍵になります。<br>一緒にその鍵を見つけましょう！」</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hidden-instructors" style="display: none;">
+                        <div class="sub-profile-grid">
+                            <div class="instructor-profile sub-profile">
+                                <img src="images/inst1-2.webp" alt="inst1-2" class="rounded-img">
+                                <p class="inst-role" style="font-weight: bold; margin-bottom: 0;">基礎コース講師</p>
+                                <p class="inst-name">入道 一</p>
+                                <p class="inst-career">IT教育ベンチャーで初心者向け<br>プログラミング講座を担当。</p>
+                                <p class="quote">「小さな成功体験を一緒に積み上げましょう！」</p>
+                            </div>
+                            <div class="instructor-profile sub-profile">
+                                <img src="images/inst1-3.webp" alt="inst1-3" class="rounded-img">
+                                <p class="inst-role" style="font-weight: bold; margin-bottom: 0;">基礎コース講師</p>
+                                <p class="inst-name">米須 郁人</p>
+                                <p class="inst-career">元SIer。未経験者への<br>サポートに定評あり。</p>
+                                <p class="quote">「あなたのペースで、一歩ずつ進めます！」</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="toggle-btn">＞＞もっとみる</button>
+                </div>
+            </div>
+
+            <div class="instructor-category" id="inst-career">
+                <div class="card-header-navy">転換コース講師</div>
+                <div class="card-body">
+                    <div class="instructor-profile profile-reverse">
+                        <div class="profile-image-wrap">
+                            <img src="images/inst2-1.webp" alt="inst2-1" class="rounded-img">
+                            <p class="inst-role" style="font-weight: bold; margin-bottom: 0;">転換コース代表講師</p>
+                            <p class="inst-name" style="font-size: 1.2rem;">桐谷 円治</p>
+                        </div>
+                        <div class="profile-details">
+                            <h4 class="card-catchphrase text-blue-dark" style="text-align: left;">「キャリアの<span class="text-orange">転換点</span>に、確かな技術と戦略を。」</h4>
+                            <dl>
+                                <dt>経歴：</dt>
+                                <dd>元メーカー系SE、30代でスタートアップCTOに就任。<br>キャリアチェンジの実体験をもとに独自の転職メソッドを構築。</dd>
+                                <dt>担当：</dt>
+                                <dd>JavaScriptフレームワーク、バックエンド基礎、ポートフォリオ作成指導</dd>
+                                <dt>実績：</dt>
+                                <dd>転職成功者200名以上。<br>講義×個別支援のハイブリッド型サポートが強み。</dd>
+                            </dl>
+                            <div class="text-center">
+                                <p class="quote">「“やり直す勇気”を、私は心から尊敬しています。<br>必ず未来が拓けます。」</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hidden-instructors" style="display: none;">
+                        <div class="sub-profile-grid">
+                            <div class="instructor-profile sub-profile">
+                                <img src="images/inst2-2.webp" alt="inst2-2" class="rounded-img">
+                                <p class="inst-role" style="font-weight: bold; margin-bottom: 0;">転換コース講師</p>
+                                <p class="inst-name">藍田 習斗</p>
+                                <p class="inst-career">広告業界からIT業界へキャリアチェンジ。</p>
+                                <p class="quote">「変わる力は、誰にでもあります。」</p>
+                            </div>
+                            <div class="instructor-profile sub-profile">
+                                <img src="images/inst2-3.webp" alt="inst2-3" class="rounded-img">
+                                <p class="inst-role" style="font-weight: bold; margin-bottom: 0;">転換コース講師</p>
+                                <p class="inst-name">上武 千恵</p>
+                                <p class="inst-career">未経験からWebエンジニアへ転職成功。</p>
+                                <p class="quote">「挑戦する気持ちを全力で応援します！」</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="toggle-btn">＞＞もっとみる</button>
+                </div>
+            </div>
+
+            <div class="instructor-category" id="inst-practical">
+                <div class="card-header-navy">実務コース講師</div>
+                <div class="card-body">
+                    <div class="instructor-profile">
+                        <div class="profile-image-wrap">
+                            <img src="images/inst3-1.webp" alt="inst3-1" class="rounded-img">
+                            <p class="inst-role" style="font-weight: bold; margin-bottom: 0;">実務コース代表講師</p>
+                            <p class="inst-name" style="font-size: 1.2rem;">古須 巧</p>
+                        </div>
+                        <div class="profile-details">
+                            <h4 class="card-catchphrase text-blue-dark" style="text-align: left;">「<span class="text-orange">現場視点</span>で、プロの思考と技術を育てる。」</h4>
+                            <dl>
+                                <dt>経歴：</dt>
+                                <dd>現役フルスタックエンジニア。<br>外資系IT企業にてSaaS開発・アジャイルマネジメントに従事。</dd>
+                                <dt>担当：</dt>
+                                <dd>チーム開発、Git/GitHub活用、API設計、開発レビュー</dd>
+                                <dt>実績：</dt>
+                                <dd>大規模開発プロジェクトを牽引中。<br>講師歴5年、現場さながらの厳しいレビューに定評あり。</dd>
+                            </dl>
+                            <div class="text-center">
+                                <p class="quote">「技術は手段。目的は“価値を生むこと”。<br>だからこそ“実践”が大事です。」</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hidden-instructors" style="display: none;">
+                        <div class="sub-profile-grid">
+                            <div class="instructor-profile sub-profile">
+                                <img src="images/inst3-2.webp" alt="inst3-2" class="rounded-img">
+                                <p class="inst-role" style="font-weight: bold; margin-bottom: 0;">実務コース講師</p>
+                                <p class="inst-name">押絵  瑠衣</p>
+                                <p class="inst-career">スタートアップ開発に多数参画。</p>
+                                <p class="quote">「実務こそ、最大の学びです！」</p>
+                            </div>
+                            <div class="instructor-profile sub-profile">
+                                <img src="images/inst3-3.webp" alt="inst3-3" class="rounded-img">
+                                <p class="inst-role" style="font-weight: bold; margin-bottom: 0;">実務コース講師</p>
+                                <p class="inst-name">徳井 傑</p>
+                                <p class="inst-career">現役フルスタックエンジニア。<br>新人育成も担当。</p>
+                                <p class="quote">「一緒に現場力を鍛えましょう！」</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="toggle-btn">＞＞もっとみる</button>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 40px; margin-bottom: 60px;">
+                <a href="contact.html" class="btn-primary" style="padding: 15px 40px; border-radius: 8px;">説明会を予約する <span class="check-icon">✓</span></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">
+            <a href="index.html">
+                <img src="images/logo.webp" alt="BRIGHT FUTURE">
+            </a>
+        </div>
+        <ul class="footer-links" style="margin: 0; padding: 0;">
+            <li><a href="instructors.html">講師紹介</a></li>
+            <li><a href="courses.html">コース紹介</a></li>
+            <li><a href="index.html">スクールの特徴</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
