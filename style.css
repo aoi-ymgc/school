@@ -167,8 +167,8 @@ header {
     background-blend-mode: overlay;
     margin-bottom: 40px;
 }
-.course-banner { background-image: url('images/course-banner.webp'); }
-.instructor-banner { background-image: url('images/instructor-banner.webp'); }
+.course-banner { background-image: url('images/course.webp'); }
+.instructor-banner { background-image: url('images/instructor.webp'); }
 
 .catchphrase {
     text-align: center;
